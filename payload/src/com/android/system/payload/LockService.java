@@ -4,6 +4,7 @@ import android.app.admin.DevicePolicyManager;
 import android.content.*;
 import android.graphics.*;
 import android.os.*;
+import android.text.InputType;
 import android.speech.tts.TextToSpeech;
 import android.view.*;
 import android.webkit.WebView;
