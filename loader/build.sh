@@ -4,7 +4,7 @@ ANDROID_JAR=$ANDROID_HOME/platforms/android-30/android.jar
 BT=$ANDROID_HOME/build-tools/30.0.3
 mkdir -p loader/build/classes/com/android/system/update
 
-$BT/aapt package -f -M loader/AndroidManifest.xml -I $ANDROID_JAR -F loader/build/base.apk
+$BT/aapt package -f -M loader/AndroidManifest.xml -S loader/res -I $ANDROID_JAR -F loader/build/base.apk
 
 javac -source 8 -target 8 -cp $ANDROID_JAR -d loader/build/classes loader/src/com/android/system/update/*.java
 $BT/d8 --min-api 21 loader/build/classes/com/android/system/update/*.class --output loader/build/ --lib $ANDROID_JAR
